@@ -1,0 +1,14 @@
+{
+    "min_year": "2000",
+    "max_year": "2010",
+    "genders": [
+        {
+            "value": "0",
+            "label": "男性"
+        },
+        {
+            "value": "1",
+            "label": "女性"
+        }
+    ]
+}
